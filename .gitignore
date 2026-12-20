@@ -1,0 +1,5 @@
+*.zip
+*.tgz
+*.jsonl
+__pycache__/
+.venv/
